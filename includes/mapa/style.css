@@ -1,0 +1,157 @@
+
+#mapa-brasil path:hover {
+    fill: #269963;
+    cursor: pointer;
+}
+
+#mapa-brasil path {
+    fill: #F1EFDF;
+    stroke: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.conter-info-lojas {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dados-loja {
+    display: flex;
+    gap: 35px;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.dados-loja .dados-text {
+    text-align: start;
+}
+
+#lojas .swiper-slide {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 20px 30px;
+    color: black;
+}
+
+#lojas .swiper-slide .estado {
+    background-color: #EBEBEB;
+    width: fit-content;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding: 0px 10px ;
+    border-radius: 6px;
+
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    display: none;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: rgba(0, 0, 0, 0.2) !important;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+    color: #269963 !important;
+
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    height: 25px;
+    top: 35px !important;
+}
+
+.swiper-button-prev {
+    left: 60% !important;
+}
+
+.swiper-button-next {
+    right: 10% !important;
+}
+
+#lojas {
+    text-align: center;
+       background-color: #fff;
+    border-radius: 16px;
+}
+
+#mapa-widget {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#info {
+    width: auto;
+    max-width: 290px;
+    position: absolute;
+    z-index: 999;
+   
+}
+
+
+
+#sec-mapa {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#mapa-brasil {
+    width: 80%;
+}
+.alfinete:hover{
+    cursor: pointer;
+}
+
+#whatsapp-mapa{
+    background-color: #1daa61;
+    padding: 6px 13px;
+    border-radius: 100px;
+    color: #fff;
+}
+
+#email-mapa{
+    text-decoration: none;
+    color: black !important;
+}
+
+@media screen and (max-width:1250px) {
+    
+}
+
+@media screen and (max-width:768px) {
+    #mapa-brasil {
+        width: 97%;
+    }
+
+    /* Este seletor não existe no seu HTML, mas estava no CSS */
+    #sec-filtro-mapa {
+        padding: 0px 30px;
+        gap: 20px;
+    }
+
+    /* Este seletor não existe no seu HTML, mas estava no CSS */
+    .filtro-mapa {
+        width: 100%;
+    }
+
+    /* Este seletor não existe no seu HTML, mas estava no CSS */
+    .linha-loja {
+        grid-template-columns: 1fr 1fr;
+        padding: 0px 30px;
+    }
+    #info{
+        left: 40px !important;
+    }
+}
